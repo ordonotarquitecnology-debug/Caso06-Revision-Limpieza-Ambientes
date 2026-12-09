@@ -1,0 +1,27 @@
+/* estilos simples para que se vea ordenado */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f4f6f5; color: #1d2a26; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+         padding: 12px 24px; background: #00573f; color: #fff; }
+header form { display: flex; gap: 10px; align-items: center; margin: 0; }
+main { max-width: 980px; margin: 0 auto; padding: 20px 16px; }
+.caja { background: #fff; border: 1px solid #d5ddda; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.angosta { max-width: 340px; margin: 40px auto; }
+.caja label { display: block; margin: 10px 0 4px; }
+.caja input[type=text], .caja input[type=password], .caja select, .caja textarea { width: 100%; padding: 8px; }
+.caja button { margin-top: 12px; }
+button { background: #00794f; color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+.filtros { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 14px; }
+.filtros select { display: block; padding: 6px; }
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 9px; border-bottom: 1px solid #d5ddda; }
+th { background: #e6f2ed; }
+.estado { padding: 2px 8px; border-radius: 10px; font-size: .9em; white-space: nowrap; }
+.asignada { background: #e4e7ea; }
+.pendiente { background: #fff0c2; }
+.conforme { background: #d3f0dc; }
+.observada { background: #fbd9d4; }
+.aviso { padding: 10px 14px; border-radius: 6px; }
+.ok { background: #d3f0dc; }
+.mal { background: #fbd9d4; }
